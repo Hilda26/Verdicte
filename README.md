@@ -2,7 +2,9 @@
 
 An AI-adjudicated, parimutuel prediction market **factory** for [GenLayer](https://www.genlayer.com/) — a single, self-contained Intelligent Contract (`contracts/verdict_market.py`, ~2,300 lines including full docstrings and design-rationale comments) submitted as a reusable contract primitive.
 
-> **Note on the deployed address below:** [`0x2b6A04D59573bc17B21eCba1969CdB72F3EF84C3`](https://studio.genlayer.com) on Studionet is an earlier, **single-market** revision of this contract (a fixed constructor with 12 arguments, one market per deployment). This repository has since been redesigned into the multi-market factory described below — a genuinely different ABI (zero-argument constructor, `market_id`-scoped methods) — so that old address does not run this version. Redeploy the current `contracts/verdict_market.py` to get a fresh address for the factory design.
+**Deployed instance (Studionet, multi-market factory):** [`0x849875C8648cdc5E47298a96bF897357C8173AaA`](https://studio.genlayer.com)
+
+> **Note:** an earlier address, `0x2b6A04D59573bc17B21eCba1969CdB72F3EF84C3`, ran a prior **single-market** revision of this contract (a fixed constructor with 12 arguments, one market per deployment) and does not run the current multi-market factory ABI (zero-argument constructor, `market_id`-scoped methods). The address above is the current version.
 
 ## What it is
 
